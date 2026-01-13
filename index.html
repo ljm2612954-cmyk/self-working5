@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Core Solutions | 혁신을 선도하는 파트너</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .primary-blue { background-color: #0f172a; }
+        .accent-blue { color: #3b82f6; }
+        .bg-light-blue { background-color: #f8fafc; }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+        }
+
+        .transition-all {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <!-- Header & Navigation -->
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 primary-blue rounded-lg flex items-center justify-center text-white font-bold text-xl">G</div>
+                <span class="text-xl font-bold tracking-tight text-slate-900">GLOBAL CORE</span>
+            </div>
+            <div class="hidden md:flex space-x-10 font-medium text-slate-600">
+                <a href="#vision" class="hover:text-blue-600 transition-colors">비전 & 미션</a>
+                <a href="#services" class="hover:text-blue-600 transition-colors">주요 서비스</a>
+                <a href="#team" class="hover:text-blue-600 transition-colors">팀 소개</a>
+                <a href="#contact" class="hover:text-blue-600 transition-colors">문의하기</a>
+            </div>
+            <button class="hidden md:block px-5 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition">상담 신청</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Header with Slogan) -->
+    <header class="pt-40 pb-24 primary-blue text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 relative z-10 text-center md:text-left">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                기술의 가치를 넘어 <br>
+                <span class="accent-blue">비즈니스의 미래</span>를 설계합니다.
+            </h1>
+            <p class="text-lg md:text-xl text-slate-400 max-w-2xl mb-10">
+                Global Core Solutions는 최첨단 기술력과 전문 지식을 바탕으로 기업의 지속 가능한 성장과 디지털 전환을 돕는 전략적 파트너입니다.
+            </p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center md:justify-start">
+                <a href="#services" class="px-8 py-4 bg-blue-600 text-white rounded-md font-bold text-lg hover:bg-blue-700 transition flex items-center justify-center">서비스 둘러보기</a>
+                <a href="#contact" class="px-8 py-4 bg-white/10 border border-white/20 text-white rounded-md font-bold text-lg hover:bg-white/20 transition flex items-center justify-center">무료 컨설팅 예약</a>
+            </div>
+        </div>
+        <!-- Abstract Background Shape -->
+        <div class="absolute right-0 top-0 w-1/3 h-full bg-blue-600/10 skew-x-12 transform translate-x-20 hidden md:block"></div>
+    </header>
+
+    <!-- Vision & Mission Section -->
+    <section id="vision" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div>
+                    <span class="text-blue-600 font-bold tracking-widest uppercase text-sm">Vision & Mission</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-4 mb-8">우리는 더 나은 세상을 만드는 <br>연결 고리가 되고자 합니다.</h2>
+                    <div class="space-y-8">
+                        <div class="flex gap-5">
+                            <div class="flex-shrink-0 w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 text-xl">
+                                <i class="fas fa-lightbulb"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">기업 비전 (Vision)</h4>
+                                <p class="text-slate-600">혁신적인 기술 통합을 통해 전 세계 기업들이 한계를 극복하고 잠재력을 실현하도록 돕는 글로벌 리더.</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-5">
+                            <div class="flex-shrink-0 w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 text-xl">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-xl font-bold mb-2">핵심 미션 (Mission)</h4>
+                                <p class="text-slate-600">고객의 비즈니스 복잡성을 단순화하고, 데이터 기반의 통찰력을 제공하여 신뢰할 수 있는 성장을 지원합니다.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <img src="https://images.unsplash.com/photo-1522071823991-b9671f9d7f1f?auto=format&fit=crop&q=80&w=600" alt="협업하는 팀원들" class="rounded-lg shadow-md col-span-2">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=400" alt="사무실 환경" class="rounded-lg shadow-md">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=400" alt="빌딩 외관" class="rounded-lg shadow-md">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-light-blue">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Our Services</h2>
+            <p class="text-slate-600 mb-16 max-w-2xl mx-auto">비즈니스 성공을 위해 최적화된 맞춤형 솔루션을 제안합니다.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-10 rounded-2xl shadow-sm border border-slate-100 transition-all service-card text-left">
+                    <div class="w-14 h-14 bg-blue-600 text-white rounded-lg flex items-center justify-center text-2xl mb-8">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">전략적 경영 컨설팅</h3>
+                    <p class="text-slate-600 mb-6">시장 분석과 데이터 진단을 통해 기업의 효율적인 운영 프로세스를 구축하고 장기적인 로드맵을 수립합니다.</p>
+                    <ul class="text-sm text-slate-500 space-y-2">
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i> 비즈니스 프로세스 최적화</li>
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i> 시장 진입 전략 수립</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-10 rounded-2xl shadow-sm border border-slate-100 transition-all service-card text-left">
+                    <div class="w-14 h-14 bg-blue-600 text-white rounded-lg flex items-center justify-center text-2xl mb-8">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">디지털 전환 솔루션</h3>
+                    <p class="text-slate-600 mb-6">최신 클라우드 기술과 AI를 도입하여 기존 인프라를 혁신하고 업무 생산성을 극대화하는 통합 시스템을 제공합니다.</p>
+                    <ul class="text-sm text-slate-500 space-y-2">
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i> 맞춤형 소프트웨어 개발</li>
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i> 클라우드 인프라 구축</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-10 rounded-2xl shadow-sm border border-slate-100 transition-all service-card text-left">
+                    <div class="w-14 h-14 bg-blue-600 text-white rounded-lg flex items-center justify-center text-2xl mb-8">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">글로벌 보안 네트워크</h3>
+                    <p class="text-slate-600 mb-6">철저한 보안 프로토콜을 바탕으로 기업의 핵심 자산인 데이터를 외부 위협으로부터 완벽하게 보호합니다.</p>
+                    <ul class="text-sm text-slate-500 space-y-2">
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i> 사이버 보안 위협 진단</li>
+                        <li><i class="fas fa-check text-blue-500 mr-2"></i> 보안 거버넌스 수립</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+                <div class="text-left">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">The Leadership</h2>
+                    <p class="text-slate-600">업계 최고의 전문가들이 모여 혁신을 이끕니다.</p>
+                </div>
+                <div class="hidden md:block">
+                    <button class="px-6 py-2 border border-slate-300 rounded hover:bg-slate-50 transition">인재 영입 보기</button>
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Member 1 -->
+                <div class="group">
+                    <div class="aspect-square bg-slate-100 rounded-xl mb-4 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=400" alt="CEO 정유진" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+                    </div>
+                    <h4 class="text-lg font-bold">정유진</h4>
+                    <p class="text-blue-600 text-sm mb-2">Chief Executive Officer</p>
+                    <p class="text-slate-500 text-sm">전략 기획 및 경영 전반 총괄</p>
+                </div>
+                <!-- Member 2 -->
+                <div class="group">
+                    <div class="aspect-square bg-slate-100 rounded-xl mb-4 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=400" alt="CTO 박지훈" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+                    </div>
+                    <h4 class="text-lg font-bold">박지훈</h4>
+                    <p class="text-blue-600 text-sm mb-2">Chief Technology Officer</p>
+                    <p class="text-slate-500 text-sm">기술 혁신 및 시스템 아키텍처</p>
+                </div>
+                <!-- Member 3 -->
+                <div class="group">
+                    <div class="aspect-square bg-slate-100 rounded-xl mb-4 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=400" alt="COO 이지우" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+                    </div>
+                    <h4 class="text-lg font-bold">이지우</h4>
+                    <p class="text-blue-600 text-sm mb-2">Chief Operating Officer</p>
+                    <p class="text-slate-500 text-sm">운영 효율화 및 글로벌 파트너십</p>
+                </div>
+                <!-- Member 4 -->
+                <div class="group">
+                    <div class="aspect-square bg-slate-100 rounded-xl mb-4 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&q=80&w=400" alt="Design Director 최윤서" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500">
+                    </div>
+                    <h4 class="text-lg font-bold">최윤서</h4>
+                    <p class="text-blue-600 text-sm mb-2">Design Director</p>
+                    <p class="text-slate-500 text-sm">UX 전략 및 브랜드 아이덴티티</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="py-24 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6">프로젝트에 대해 <br>이야기를 나눠볼까요?</h2>
+                    <p class="text-slate-600 mb-8 leading-relaxed">상담 신청을 남겨주시면 담당 전문가가 24시간 이내에 연락드려 비즈니스 진단 및 맞춤 제안을 도와드립니다.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4 text-slate-700">
+                            <i class="fas fa-map-marker-alt text-blue-600"></i>
+                            <span>서울특별시 강남구 테헤란로 123, 글로벌 타워 15층</span>
+                        </div>
+                        <div class="flex items-center gap-4 text-slate-700">
+                            <i class="fas fa-phone-alt text-blue-600"></i>
+                            <span>02-123-4567</span>
+                        </div>
+                        <div class="flex items-center gap-4 text-slate-700">
+                            <i class="fas fa-envelope text-blue-600"></i>
+                            <span>contact@globalcore.com</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-slate-100">
+                    <form id="inquiryForm" class="space-y-4">
+                        <div class="grid grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-1">성함</label>
+                                <input type="text" placeholder="홍길동" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none transition">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-1">연락처</label>
+                                <input type="text" placeholder="010-0000-0000" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none transition">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-1">이메일 주소</label>
+                            <input type="email" placeholder="example@company.com" class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none transition">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-1">관심 서비스</label>
+                            <select class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none transition">
+                                <option>서비스를 선택해주세요</option>
+                                <option>경영 컨설팅</option>
+                                <option>디지털 전환</option>
+                                <option>보안 네트워크</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-slate-700 mb-1">문의 내용</label>
+                            <textarea rows="4" placeholder="문의하실 내용을 상세히 적어주세요." class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-lg focus:ring-2 focus:ring-blue-500 focus:outline-none transition"></textarea>
+                        </div>
+                        <button type="button" onclick="handleSubmit()" class="w-full py-4 bg-blue-600 text-white rounded-lg font-bold hover:bg-blue-700 transition shadow-md shadow-blue-200">상담 신청하기</button>
+                    </form>
+                    <div id="successMessage" class="hidden mt-4 p-4 bg-green-50 text-green-700 rounded-lg border border-green-200 text-center">
+                        문의가 성공적으로 전송되었습니다. 곧 연락드리겠습니다!
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 primary-blue text-slate-400 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-white/10 rounded flex items-center justify-center text-white font-bold">G</div>
+                <span class="text-lg font-bold text-white">GLOBAL CORE</span>
+            </div>
+            <div class="flex space-x-6 text-sm">
+                <a href="#" class="hover:text-white transition">이용약관</a>
+                <a href="#" class="hover:text-white transition">개인정보처리방침</a>
+                <a href="#" class="hover:text-white transition">기업 윤리 강령</a>
+            </div>
+            <div class="flex space-x-4 text-xl">
+                <a href="#" class="hover:text-white transition"><i class="fab fa-facebook-square"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fab fa-linkedin"></i></a>
+                <a href="#" class="hover:text-white transition"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="text-center mt-8 text-xs text-slate-500">
+            © 2026 Global Core Solutions Inc. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        // Form submission simulation
+        function handleSubmit() {
+            const form = document.getElementById('inquiryForm');
+            const message = document.getElementById('successMessage');
+            
+            // 시뮬레이션: 폼 숨기고 성공 메시지 표시
+            form.style.opacity = '0.5';
+            form.style.pointerEvents = 'none';
+            
+            setTimeout(() => {
+                form.classList.add('hidden');
+                message.classList.remove('hidden');
+            }, 800);
+        }
+
+        // Navigation Scroll Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-lg');
+            } else {
+                nav.classList.remove('shadow-lg');
+            }
+        });
+    </script>
+</body>
+</html>
